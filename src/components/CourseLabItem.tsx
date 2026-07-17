@@ -17,7 +17,7 @@ export const CourseLabItem = ({courseLabId,name,marks,onDelete}:CourseLabProp)=>
 
             <View style={styles.bottomRow}>
                 <View>
-                    <Text style={styles.courseMarks}>{marks} Marksc</Text>
+                    <Text style={styles.courseMarks}>{marks} Marks</Text>
                 </View>
                  <TouchableOpacity onPress={()=>onDelete(courseLabId)}><Text style={styles.deleteBtnText}>Remove</Text></TouchableOpacity>
             </View>
